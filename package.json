@@ -19,7 +19,7 @@
     "responses-api",
     "llm-gateway"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ltlly/magpie-agent-freehand.git"
